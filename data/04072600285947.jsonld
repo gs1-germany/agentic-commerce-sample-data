@@ -6,6 +6,7 @@
         "schema": "http://schema.org/",
         "gs1": "https://ref.gs1.org/voc/",
         "dcat": "http://www.w3.org/ns/dcat#",
+        "dct": "http://purl.org/dc/terms/",
         "gs1:availabilityStarts": {
             "@type": "xsd:dateTime"
         },
